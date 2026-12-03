@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>해양수산인재개발원 | 국민과 함께하는 해양수산 교육 포털</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span class="gov-badge">대한민국 해양수산부 소속기관</span>
+      <div class="utility-controls">
+        <span class="font-label">화면크기</span>
+        <button type="button" class="util-btn" id="fontDecrease" aria-label="글자 축소">가-</button>
+        <button type="button" class="util-btn" id="fontReset" aria-label="글자 기본">기본</button>
+        <button type="button" class="util-btn" id="fontIncrease" aria-label="글자 확대">가+</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="17" fill="#0A4D8C" />
+            <path d="M6 21C10 17 14 25 18 21C22 17 26 25 30 21" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M8 15C12 12 15 18 18 15C21 12 24 18 28 15" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-sub">해양수산부</span>
+          <strong class="logo-title">해양수산인재개발원</strong>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="주 메뉴">
+        <a href="#about">기관소개</a>
+        <a href="#duties">주요업무</a>
+        <a href="#programs">교육과정 안내</a>
+        <a href="#community">국민소통</a>
+        <a href="#location">오시는 길</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-wave" aria-hidden="true"></div>
+      <!-- Seagulls -->
+      <div class="hero-seagulls" aria-hidden="true">
+        <svg class="seagull seagull-1" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 18C12 8 22 8 30 16C38 8 48 8 56 18" stroke="rgba(255,255,255,0.85)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg class="seagull seagull-2" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 18C13 10 22 10 30 17C38 10 47 10 54 18" stroke="rgba(255,255,255,0.7)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg class="seagull seagull-3" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 18C14 11 22 11 30 17C38 11 46 11 52 18" stroke="rgba(255,255,255,0.55)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg class="seagull seagull-4" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 18C12 9 22 9 30 16C38 9 48 9 55 18" stroke="rgba(255,255,255,0.8)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg class="seagull seagull-5" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M7 18C14 10 22 10 30 17C38 10 46 10 53 18" stroke="rgba(255,255,255,0.65)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg class="seagull seagull-6" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 18C15 12 22 12 30 17C38 12 45 12 51 18" stroke="rgba(255,255,255,0.5)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <!-- Ocean Waves -->
+      <div class="hero-ocean" aria-hidden="true">
+        <svg class="ocean-wave wave-deep" viewBox="0 0 1440 160" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="seaDeepGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#0369a1" stop-opacity="0.85"/>
+              <stop offset="100%" stop-color="#082f49" stop-opacity="0.98"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,45 C220,95 440,5 720,45 C1000,85 1220,15 1440,50 L1440,160 L0,160 Z" fill="url(#seaDeepGrad)"/>
+        </svg>
+        <svg class="ocean-wave wave-mid" viewBox="0 0 1440 160" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="seaMidGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#0284c7" stop-opacity="0.72"/>
+              <stop offset="100%" stop-color="#0c4a6e" stop-opacity="0.95"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,68 C280,20 560,115 880,62 C1140,20 1300,72 1440,58 L1440,160 L0,160 Z" fill="url(#seaMidGrad)"/>
+          <path d="M0,68 C280,20 560,115 880,62 C1140,20 1300,72 1440,58" fill="none" stroke="rgba(224, 242, 254, 0.55)" stroke-width="2.5"/>
+        </svg>
+        <svg class="ocean-wave wave-front" viewBox="0 0 1440 160" preserveAspectRatio="none">
+          <path d="M0,104 C320,66 640,136 960,96 C1200,68 1340,94 1440,106 L1440,160 L0,160 Z" fill="#f8fafc"/>
+        </svg>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="hero-pill">국민과 함께 여는 푸른 미래</span>
+          <h1>바다의 미래를 설계하는<br /><span>해양수산 인재 양성의 요람</span></h1>
+          <p>
+            해양수산인재개발원은 해양수산 공무원, 어업인, 그리고 일반 국민을 대상으로
+            체계적이고 전문적인 교육훈련을 제공하여 지속 가능한 해양수산 발전을 이끕니다.
+          </p>
+          <div class="hero-actions">
+            <a href="#duties" class="btn btn-primary">주요 업무 살펴보기</a>
+            <a href="#programs" class="btn btn-outline">교육과정 찾기</a>
+          </div>
+        </div>
+
+        <div class="hero-quick-grid">
+          <a href="#duties" class="quick-card" data-duty-target="0">
+            <div class="quick-icon">🏛️</div>
+            <h3>공무원 역량교육</h3>
+            <p>신규자·직무전문·리더십 과정</p>
+          </a>
+          <a href="#duties" class="quick-card" data-duty-target="1">
+            <div class="quick-icon">⚓</div>
+            <h3>어업인·귀어 교육</h3>
+            <p>수산기술·안전조업·귀어귀촌</p>
+          </a>
+          <a href="#duties" class="quick-card" data-duty-target="2">
+            <div class="quick-icon">💻</div>
+            <h3>사이버 교육센터</h3>
+            <p>언제 어디서나 온라인 수강</p>
+          </a>
+          <a href="#duties" class="quick-card" data-duty-target="3">
+            <div class="quick-icon">🌊</div>
+            <h3>대국민 해양교육</h3>
+            <p>청소년·일반인 해양안전 체험</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Stats Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">기관소개</span>
+          <h2>해양수산인재개발원은 어떤 곳인가요?</h2>
+          <p>
+            부산 기장군에 위치한 해양수산부 소속 전문 교육기관으로,
+            해양·수산·해운·항만 분야의 핵심 인재를 양성하고 국민의 해양 의식을 높이는 역할을 수행합니다.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <strong class="stat-num">150+</strong>
+            <span class="stat-label">연간 운영 교육과정</span>
+          </div>
+          <div class="stat-card">
+            <strong class="stat-num">45,000+</strong>
+            <span class="stat-label">연간 교육 수료 인원</span>
+          </div>
+          <div class="stat-card">
+            <strong class="stat-num">96.4%</strong>
+            <span class="stat-label">교육생 종합 만족도</span>
+          </div>
+          <div class="stat-card">
+            <strong class="stat-num">24시간</strong>
+            <span class="stat-label">사이버 교육 상시 개방</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Duties Section -->
+    <section class="section duties-section" id="duties">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">주요업무</span>
+          <h2>국민을 위한 5대 핵심 업무</h2>
+          <p>각 탭을 선택하여 해양수산인재개발원의 상세 업무 내용을 확인하세요.</p>
+        </div>
+
+        <div class="duty-tabs" role="tablist" aria-label="주요 업무 분류">
+          <button type="button" class="duty-tab active" role="tab" aria-selected="true" data-tab="0">1. 공무원 직무·역량 교육</button>
+          <button type="button" class="duty-tab" role="tab" aria-selected="false" data-tab="1">2. 어업인·수산업 종사자 교육</button>
+          <button type="button" class="duty-tab" role="tab" aria-selected="false" data-tab="2">3. 스마트·사이버 교육 운영</button>
+          <button type="button" class="duty-tab" role="tab" aria-selected="false" data-tab="3">4. 대국민·청소년 해양교육</button>
+          <button type="button" class="duty-tab" role="tab" aria-selected="false" data-tab="4">5. 교육연구 및 국제협력</button>
+        </div>
+
+        <div class="duty-panel" id="dutyPanel">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Training Programs Catalog -->
+    <section class="section programs-section" id="programs">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">교육과정 안내</span>
+          <h2>대상별 맞춤형 교육 프로그램</h2>
+          <p>교육 대상을 선택하면 참여 가능한 대표 과정을 한눈에 볼 수 있습니다.</p>
+        </div>
+
+        <div class="filter-bar">
+          <button type="button" class="filter-btn active" data-filter="all">전체 과정</button>
+          <button type="button" class="filter-btn" data-filter="official">공무원</button>
+          <button type="button" class="filter-btn" data-filter="fisherman">어업인·귀어인</button>
+          <button type="button" class="filter-btn" data-filter="public">일반국민·청소년</button>
+        </div>
+
+        <div class="programs-grid" id="programsGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Community: Notices & FAQ -->
+    <section class="section community-section" id="community">
+      <div class="container community-grid">
+        <!-- Notices -->
+        <div class="notices-box">
+          <div class="box-header">
+            <h3>공지사항 및 교육 소식</h3>
+            <span class="badge-live">최신</span>
+          </div>
+          <ul class="notice-list">
+            <li>
+              <span class="notice-cat">교육안내</span>
+              <a href="#programs">2026년도 하반기 귀어·귀촌 종합실무과정 교육생 모집</a>
+              <time>2026.12.01</time>
+            </li>
+            <li>
+              <span class="notice-cat">공지</span>
+              <a href="#programs">사이버 교육센터 시스템 정기 점검 안내 (12월 둘째 주)</a>
+              <time>2026.11.28</time>
+            </li>
+            <li>
+              <span class="notice-cat">행사</span>
+              <a href="#programs">겨울방학 맞이 청소년 해양안전·생태 체험 캠프 접수 시작</a>
+              <time>2026.11.22</time>
+            </li>
+            <li>
+              <span class="notice-cat">채용/모집</span>
+              <a href="#programs">2027년 해양수산 분야 전문 외래강사 인력풀 등록 안내</a>
+              <time>2026.11.15</time>
+            </li>
+          </ul>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="faq-box">
+          <div class="box-header">
+            <h3>자주 묻는 질문 (FAQ)</h3>
+          </div>
+          <div class="faq-list" id="faqList">
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>일반 국민도 교육에 참여할 수 있나요?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>네, 가능합니다. 귀어·귀촌 희망자 교육, 해양안전 체험, 사이버 해양상식 과정 등 일반 국민과 청소년을 위한 다양한 개방형 교육과정을 운영하고 있습니다.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>교육 신청은 어떻게 하나요?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>해양수산인재개발원 교육신청 시스템 또는 사이버 교육센터에서 회원가입 후 원하시는 과정을 선택하여 온라인으로 신청하실 수 있습니다.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>교육비와 숙식 지원 여부가 궁금합니다.</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>공공 교육과정은 대부분 무료로 운영되며, 합숙이 필요한 장기 집합교육의 경우 기숙사 및 식사 지원 규정에 따라 안내해 드립니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="section location-section" id="location">
+      <div class="container">
+        <div class="location-card">
+          <div class="location-info">
+            <span class="section-tag">오시는 길</span>
+            <h2>해양수산인재개발원 위치 안내</h2>
+            <ul class="info-list">
+              <li><strong>주소:</strong> 부산광역시 기장군 기장읍 기장해안로 322</li>
+              <li><strong>대표전화:</strong> 051-720-7700 (교육상담 평일 09:00 ~ 18:00)</li>
+              <li><strong>대중교통:</strong> 동해선 오시리아역 하차 후 시내버스(1001번, 181번 등) 이용</li>
+            </ul>
+          </div>
+          <div class="location-visual" aria-hidden="true">
+            <div class="map-placeholder">
+              <span>📍 부산 기장군 동해안</span>
+              <small>해양수산인재개발원 캠퍼스</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Course Detail Modal -->
+  <div class="modal-backdrop" id="courseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="닫기">&times;</button>
+      <span class="modal-badge" id="modalBadge">대상</span>
+      <h3 id="modalTitle">과정명</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-meta" id="modalMeta"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="modalConfirm">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>해양수산인재개발원</strong>
+        <p>(46083) 부산광역시 기장군 기장읍 기장해안로 322 | 대표전화 051-720-7700</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">기관소개</a>
+        <a href="#duties">주요업무</a>
+        <a href="#programs">교육과정</a>
+        <a href="#location">오시는 길</a>
+      </div>
+      <p class="copyright">&copy; 2026 해양수산인재개발원. All rights reserved. (국민 정보전달 포털)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
